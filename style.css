@@ -1,0 +1,86 @@
+* {
+  padding: 0;
+  margin: 0;  
+}
+body {
+    background-color: rgb(92, 92, 183);
+}
+.form___field {
+    background-color: white;
+    width: 70%;
+    margin: auto;
+    margin-top: 100px;
+    border: none;
+    padding: 20px;
+    border-left: 8px solid rgb(90, 42, 135);
+
+    display: flex;
+    flex-direction: column;
+}
+.form___legend {
+    padding-top: 80px;
+    color:rgb(100, 135, 201);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    
+    /* border: solid 1px black; */
+}
+.form___label {
+    text-transform: uppercase;
+    font-size: 10px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    
+    /* border: solid 1px black; */
+}
+.form___input {
+    margin-bottom: 5px;
+    height: 30px;
+    border: none;    
+    border-bottom: 1px solid rgb(100, 135, 201);
+}
+.form___input:focus {
+    outline: none;
+}
+
+
+
+
+.form___nav {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.form___submit {
+    background-color: rgb(92, 92, 183);
+    color: white;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+}
+.form___div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.form___div p{
+    padding-right: 5px;
+    font-size: 10px;
+}
+.jaPossuiCadastro-login {
+    font-size: 10px;
+}
+.form___cadastre-se {
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-left: 10px;
+    text-decoration: none;
+}
+.form___link {
+    font-size: 10px;
+}
